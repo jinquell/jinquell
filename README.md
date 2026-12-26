@@ -9,9 +9,9 @@
   <img src="https://img.shields.io/badge/Based_in-South_Korea-22a5c9?style=flat-square" alt="South Korea">
 </p>
 
-I'm building **Pado** from scratch, an IDE where you and your AI agents work side by side. Along the way I make small tools that solve my own problems.
+I write software as a hobby. My main side project is **Pado**, an IDE I'm building from scratch where you and your AI agents work side by side. Along the way I make small tools that solve my own problems.
 
-## Flagship
+## Main project
 
 <img src="assets/pado.svg" width="100%" alt="Pado: keep coding while your agents work in parallel">
 

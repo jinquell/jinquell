@@ -9,9 +9,9 @@
   <img src="https://img.shields.io/badge/Based_in-South_Korea-22a5c9?style=flat-square" alt="South Korea">
 </p>
 
-**Pado**를 처음부터 직접 만들고 있습니다. 사람과 AI 에이전트가 나란히 일하는 IDE입니다. 그 과정에서 제게 필요했던 작은 도구들도 만듭니다.
+취미로 개발을 하고 있습니다. 가장 공들이는 작업은 처음부터 직접 만들고 있는 **Pado**로, 사람과 AI 에이전트가 나란히 일하는 IDE입니다. 그 과정에서 제게 필요했던 작은 도구들도 만듭니다.
 
-## 대표 프로젝트
+## 주요 프로젝트
 
 <img src="assets/pado.ko.svg" width="100%" alt="Pado: 에이전트가 병렬로 일하는 동안 코딩을 이어가는 IDE">
 
