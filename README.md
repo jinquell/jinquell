@@ -1,48 +1,68 @@
-# 안녕하세요, jedi입니다
+<div align="center">
 
-백엔드와 Cloud/DevOps를 바탕으로, 요즘은 AI를 실제 작업에 붙이는 **데스크톱 앱과 개발 도구**를 만들고 있습니다.
+# jedi
 
-> Backend & DevOps developer in South Korea, building desktop apps and developer tools around AI agents.
+**Building native tools for working with AI agents**<br>
+AI 에이전트와 함께 일하기 위한 네이티브 도구를 만듭니다
 
-## 대표 프로젝트: Pado (파도)
+[English](#english) · [한국어](#한국어) · [Blog](https://kojin0921.tistory.com/)
 
-**AI 에이전트 시대를 위한 올인원 네이티브 개발 환경**입니다. 처음부터 직접 만들고 있으며, 현재 1.0.0 출시 후보 단계로 비공개 개발 중입니다. (Rust, GPUI 기반 · Windows 10/11)
+</div>
 
-- Claude Code, Codex 같은 에이전트에게 작업을 병렬로 맡기고, 결정이 필요한 일은 한곳에서 확인
-- 작업마다 Git worktree를 나누고, 여러 파일의 변경을 조각(hunk) 단위로 검토해 반영
-- 에디터(Tree-sitter, LSP), 디버거(DAP), DB Studio, 터미널, 브라우저를 한 창에서 사용
-- MCP 서버와 스킬 관리, 로컬 AI 자동완성, 토큰 사용량과 하루 예산 관리
-- Telegram, Slack, Discord에서 에이전트의 승인 요청에 응답
+---
 
-## 그 밖에 만든 것
+## English
 
-| 프로젝트 | 설명 | 주요 기술 |
-| --- | --- | --- |
-| [**Starfall**](https://github.com/WRL-SPR/Starfall) | 음성이나 글로 Mac 앱을 조작하는 비서 (베타, [Freefall](https://github.com/walidboulanouar/freefall) 기반) | Swift, Python |
-| [**pc-remote**](https://github.com/WRL-SPR/pc-remote) | 갤럭시에서 PC를 켜고 끄는 원격 전원 앱 (WOL, Artemis 연동) | Kotlin, PowerShell |
-| [**pado-skills**](https://github.com/WRL-SPR/pado-skills) | 한국어 스킬 팩을 담은 Claude Code 플러그인 마켓플레이스 | Agent Skills |
+I'm a developer in South Korea, building **Pado** from scratch, along with small tools that solve my own problems.
 
-## 팀 프로젝트
+### Pado
 
-| 프로젝트 | 설명 | 주요 기술 |
-| --- | --- | --- |
-| [**AI_NaviGo**](https://github.com/WRL-SPR/AI_NaviGo) | AI 기반 여행 일정 생성 웹 서비스 (2025, 5주) | Spring Boot, FastAPI |
-| [**MediFlow**](https://github.com/WRL-SPR/MediFlow) | 병원 ERP 시스템 | Java, JSP, Oracle, Tomcat |
+A native workspace where you keep coding while AI agents work in parallel.<br>
+<sub>Private · 1.0.0 release candidate · Windows</sub>
 
-## 기술 스택
+- Run Claude Code and Codex tasks side by side, each in its own Git worktree
+- See what needs your decision in one place, and answer from Telegram, Slack or Discord
+- Review agent changes hunk by hunk before they land
+- Editor, debugger, database, terminal and browser in one window
 
-**언어**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=gnometerminal&logoColor=white)
+### Other work
 
-**백엔드**<br>
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=nodedotjs&logoColor=white)
+- **[Starfall](https://github.com/WRL-SPR/Starfall)**: operate your Mac by voice or text. Built on [Freefall](https://github.com/walidboulanouar/freefall).
+- **[pc-remote](https://github.com/WRL-SPR/pc-remote)**: wake and shut down your PC from a Galaxy phone.
+- **[pado-skills](https://github.com/WRL-SPR/pado-skills)**: agent skill packs, including Korean ones, for Claude Code.
+- **Team projects**: [AI_NaviGo](https://github.com/WRL-SPR/AI_NaviGo), an AI travel planner, and [MediFlow](https://github.com/WRL-SPR/MediFlow), a hospital ERP.
 
-**인프라 · DevOps**<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-000000?style=flat&logo=ansible&logoColor=white) ![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat&logo=openstack&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+### Principles
 
-**가상화 · 서버**<br>
-![VMware vSphere](https://img.shields.io/badge/VMware%20vSphere-607078?style=flat&logo=vmware&logoColor=white) ![KVM](https://img.shields.io/badge/KVM-123456?style=flat&logo=linux&logoColor=white) ![PowerCLI](https://img.shields.io/badge/PowerCLI-0078D4?style=flat&logo=vmware&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat&logo=gnometerminal&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D6?style=flat&logo=gnometerminal&logoColor=white)
+- **Your AI, your subscription.** Use the plan or local model you already have.
+- **On your own machine.** Native apps first.
+- **Verify before you trust.** Agents write fast; people decide what ships.
 
-## 블로그
+---
 
-[kojin0921.tistory.com](https://kojin0921.tistory.com/)
+## 한국어
+
+한국에서 개발하고 있습니다. **Pado**를 처음부터 직접 만들고 있고, 제게 필요했던 작은 도구들도 함께 만듭니다.
+
+### Pado (파도)
+
+AI 에이전트가 병렬로 일하는 동안 코딩을 이어갈 수 있는 네이티브 개발 환경입니다.<br>
+<sub>비공개 · 1.0.0 출시 후보 · Windows</sub>
+
+- Claude Code와 Codex 작업을 나란히 실행하고, 작업마다 Git worktree를 분리
+- 결정이 필요한 일을 한곳에서 확인하고, Telegram, Slack, Discord에서도 응답
+- 에이전트가 바꾼 코드를 조각(hunk) 단위로 검토한 뒤 반영
+- 에디터, 디버거, 데이터베이스, 터미널, 브라우저를 한 창에서 사용
+
+### 그 밖의 작업
+
+- **[Starfall](https://github.com/WRL-SPR/Starfall)**: 말이나 글로 Mac을 조작합니다. [Freefall](https://github.com/walidboulanouar/freefall) 기반입니다.
+- **[pc-remote](https://github.com/WRL-SPR/pc-remote)**: 갤럭시에서 PC를 켜고 끕니다.
+- **[pado-skills](https://github.com/WRL-SPR/pado-skills)**: 한국어 스킬을 포함한 Claude Code용 에이전트 스킬 모음입니다.
+- **팀 프로젝트**: AI 여행 일정 서비스 [AI_NaviGo](https://github.com/WRL-SPR/AI_NaviGo), 병원 ERP [MediFlow](https://github.com/WRL-SPR/MediFlow)
+
+### 원칙
+
+- **쓰던 AI 그대로.** 이미 구독 중인 요금제나 로컬 모델을 씁니다.
+- **내 컴퓨터에서.** 네이티브 앱을 우선합니다.
+- **믿기 전에 확인.** 에이전트는 빠르게 쓰고, 반영은 사람이 결정합니다.
