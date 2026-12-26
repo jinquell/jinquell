@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Based_in-South_Korea-22a5c9?style=flat-square" alt="South Korea">
 </p>
 
-I write software as a hobby. My main side project is **Pado**, an IDE I'm building from scratch where you and your AI agents work side by side. Along the way I make small tools that solve my own problems.
+I write software as a hobby. **Pado**, an IDE I'm building from scratch where you and your AI agents work side by side, is where most of my time and tokens have gone. My other tools started as things that bugged me, so I built them and made them public.
 
 ## Main project
 
@@ -46,7 +46,7 @@ Editor, debugger, DB Studio, terminal, browser, MCP and skills.
 </tr>
 </table>
 
-## More projects
+## Built to fix my own annoyances
 
 <p>
   <a href="https://github.com/WRL-SPR/Starfall"><img src="assets/starfall.svg" width="32.5%" alt="Starfall: operate your Mac by voice or text"></a>

@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Based_in-South_Korea-22a5c9?style=flat-square" alt="South Korea">
 </p>
 
-취미로 개발을 하고 있습니다. 가장 공들이는 작업은 처음부터 직접 만들고 있는 **Pado**로, 사람과 AI 에이전트가 나란히 일하는 IDE입니다. 그 과정에서 제게 필요했던 작은 도구들도 만듭니다.
+취미로 개발을 하고 있습니다. 시간과 토큰을 가장 많이 쏟은 결정체는 처음부터 직접 만들고 있는 **Pado**로, 사람과 AI 에이전트가 나란히 일하는 IDE입니다. 다른 도구들은 제가 불편해서 만들었고, 그대로 공개했습니다.
 
 ## 주요 프로젝트
 
@@ -46,7 +46,7 @@ Claude Code와 Codex 작업을 나란히 실행하고, 작업마다 Git worktree
 </tr>
 </table>
 
-## 다른 프로젝트
+## 불편해서 만든 것들
 
 <p>
   <a href="https://github.com/WRL-SPR/Starfall"><img src="assets/starfall.ko.svg" width="32.5%" alt="Starfall: 말이나 글로 Mac 조작"></a>
