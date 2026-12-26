@@ -4,14 +4,23 @@
 
 > Backend & DevOps developer in South Korea, building desktop apps and developer tools around AI agents.
 
-## 지금 만드는 것
+## 대표 프로젝트: Pado (파도)
+
+**AI 에이전트 시대를 위한 올인원 네이티브 개발 환경**입니다. 처음부터 직접 만들고 있으며, 현재 1.0.0 출시 후보 단계로 비공개 개발 중입니다. (Rust, GPUI 기반 · Windows 10/11)
+
+- Claude Code, Codex 같은 에이전트에게 작업을 병렬로 맡기고, 결정이 필요한 일은 한곳에서 확인
+- 작업마다 Git worktree를 나누고, 여러 파일의 변경을 조각(hunk) 단위로 검토해 반영
+- 에디터(Tree-sitter, LSP), 디버거(DAP), DB Studio, 터미널, 브라우저를 한 창에서 사용
+- MCP 서버와 스킬 관리, 로컬 AI 자동완성, 토큰 사용량과 하루 예산 관리
+- Telegram, Slack, Discord에서 에이전트의 승인 요청에 응답
+
+## 그 밖에 만든 것
 
 | 프로젝트 | 설명 | 주요 기술 |
 | --- | --- | --- |
 | [**Starfall**](https://github.com/WRL-SPR/Starfall) | 음성이나 글로 Mac 앱을 조작하는 비서 (베타, [Freefall](https://github.com/walidboulanouar/freefall) 기반) | Swift, Python |
 | [**pc-remote**](https://github.com/WRL-SPR/pc-remote) | 갤럭시에서 PC를 켜고 끄는 원격 전원 앱 (WOL, Artemis 연동) | Kotlin, PowerShell |
 | [**pado-skills**](https://github.com/WRL-SPR/pado-skills) | 한국어 스킬 팩을 담은 Claude Code 플러그인 마켓플레이스 | Agent Skills |
-| [**jcode** (fork)](https://github.com/WRL-SPR/jcode) | Rust 코딩 에이전트의 Windows 사용성 보강 | Rust |
 
 ## 팀 프로젝트
 
