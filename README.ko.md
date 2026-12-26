@@ -46,18 +46,18 @@ Claude Code와 Codex 작업을 나란히 실행하고, 작업마다 Git worktree
 </tr>
 </table>
 
-**오케스트레이션 스킬 (공개):** [pado-skills](https://github.com/WRL-SPR/pado-skills)는 Pado에서 도는 에이전트에게 자기 역할(조정자, 계획자, 작업자)과 일을 넘기는 방법을 알려 줍니다.
+**오케스트레이션 스킬 (공개):** [pado-skills](https://github.com/jinquell/pado-skills)는 Pado에서 도는 에이전트에게 자기 역할(조정자, 계획자, 작업자)과 일을 넘기는 방법을 알려 줍니다.
 
 ## 불편해서 만든 것들
 
 <p>
-  <a href="https://github.com/WRL-SPR/Starfall"><img src="assets/starfall.ko.svg" width="49%" alt="Starfall: 말이나 글로 Mac 조작"></a>
-  <a href="https://github.com/WRL-SPR/pc-remote"><img src="assets/pc-remote.ko.svg" width="49%" alt="pc-remote: 갤럭시용 PC 원격 전원"></a>
+  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.ko.svg" width="49%" alt="Starfall: 말이나 글로 Mac 조작"></a>
+  <a href="https://github.com/jinquell/pc-remote"><img src="assets/pc-remote.ko.svg" width="49%" alt="pc-remote: 갤럭시용 PC 원격 전원"></a>
 </p>
 
 <sub>Starfall은 오픈소스 [Freefall](https://github.com/walidboulanouar/freefall)을 바탕으로 만들었습니다.</sub>
 
-**팀 프로젝트:** [AI_NaviGo](https://github.com/WRL-SPR/AI_NaviGo) (AI 여행 일정 서비스) · [MediFlow](https://github.com/WRL-SPR/MediFlow) (병원 ERP)
+**팀 프로젝트:** [AI_NaviGo](https://github.com/jinquell/AI_NaviGo) (AI 여행 일정 서비스) · [MediFlow](https://github.com/jinquell/MediFlow) (병원 ERP)
 
 ## 만드는 원칙
 

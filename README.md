@@ -46,18 +46,18 @@ Editor, debugger, DB Studio, terminal, browser, MCP and skills.
 </tr>
 </table>
 
-**Orchestration skills (public):** [pado-skills](https://github.com/WRL-SPR/pado-skills) tells an agent its role in Pado (lead, planner or worker) and how to hand work off.
+**Orchestration skills (public):** [pado-skills](https://github.com/jinquell/pado-skills) tells an agent its role in Pado (lead, planner or worker) and how to hand work off.
 
 ## Built to fix my own annoyances
 
 <p>
-  <a href="https://github.com/WRL-SPR/Starfall"><img src="assets/starfall.svg" width="49%" alt="Starfall: operate your Mac by voice or text"></a>
-  <a href="https://github.com/WRL-SPR/pc-remote"><img src="assets/pc-remote.svg" width="49%" alt="pc-remote: PC power control from a Galaxy phone"></a>
+  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.svg" width="49%" alt="Starfall: operate your Mac by voice or text"></a>
+  <a href="https://github.com/jinquell/pc-remote"><img src="assets/pc-remote.svg" width="49%" alt="pc-remote: PC power control from a Galaxy phone"></a>
 </p>
 
 <sub>Starfall is built on the open-source [Freefall](https://github.com/walidboulanouar/freefall).</sub>
 
-**Team projects:** [AI_NaviGo](https://github.com/WRL-SPR/AI_NaviGo) (AI travel planner) · [MediFlow](https://github.com/WRL-SPR/MediFlow) (hospital ERP)
+**Team projects:** [AI_NaviGo](https://github.com/jinquell/AI_NaviGo) (AI travel planner) · [MediFlow](https://github.com/jinquell/MediFlow) (hospital ERP)
 
 ## How I build
 
