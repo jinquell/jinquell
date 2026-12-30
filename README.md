@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="jedi: building Pado, an IDE for working with AI agents">
+  <img src="assets/banner.svg" width="100%" alt="jinquell: building Pado, an IDE for working with AI agents">
 </p>
 
 <p align="center"><b>English</b> &nbsp;|&nbsp; <a href="README.ko.md">한국어</a></p>
