@@ -51,11 +51,11 @@ Claude Code와 Codex 작업을 나란히 실행하고, 작업마다 Git worktree
 ## 불편해서 만든 것들
 
 <p>
-  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.ko.svg" width="49%" alt="Starfall: 말이나 글로 Mac 조작"></a>
+  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.ko.svg" width="49%" alt="Starglint: 말이나 글로 Mac 조작"></a>
   <a href="https://github.com/jinquell/pc-remote"><img src="assets/pc-remote.ko.svg" width="49%" alt="pc-remote: 갤럭시용 PC 원격 전원"></a>
 </p>
 
-<sub>Starfall은 오픈소스 [Freefall](https://github.com/walidboulanouar/freefall)을 바탕으로 만들었습니다.</sub>
+<sub>Starglint(이전 이름: Starfall)는 오픈소스 [Freefall 0.6.0](https://github.com/walidboulanouar/freefall)을 바탕으로 만들었습니다.</sub>
 
 **팀 프로젝트:** [AI_NaviGo](https://github.com/jinquell/AI_NaviGo) (AI 여행 일정 서비스) · [MediFlow](https://github.com/jinquell/MediFlow) (병원 ERP)
 

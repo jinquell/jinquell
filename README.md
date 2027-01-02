@@ -51,11 +51,11 @@ Editor, debugger, DB Studio, terminal, browser, MCP and skills.
 ## Built to fix my own annoyances
 
 <p>
-  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.svg" width="49%" alt="Starfall: operate your Mac by voice or text"></a>
+  <a href="https://github.com/jinquell/Starfall"><img src="assets/starfall.svg" width="49%" alt="Starglint: operate your Mac by voice or text"></a>
   <a href="https://github.com/jinquell/pc-remote"><img src="assets/pc-remote.svg" width="49%" alt="pc-remote: PC power control from a Galaxy phone"></a>
 </p>
 
-<sub>Starfall is built on the open-source [Freefall](https://github.com/walidboulanouar/freefall).</sub>
+<sub>Starglint (formerly Starfall) is built on the open-source [Freefall 0.6.0](https://github.com/walidboulanouar/freefall).</sub>
 
 **Team projects:** [AI_NaviGo](https://github.com/jinquell/AI_NaviGo) (AI travel planner) · [MediFlow](https://github.com/jinquell/MediFlow) (hospital ERP)
 
